@@ -1,0 +1,582 @@
+17:00:15.868 [http-nio-8002-exec-2] ERROR ERROR - 异常
+org.springframework.jdbc.BadSqlGrammarException: 
+### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: Table 'file.f_file_chunk' doesn't exist
+### The error may exist in com/yao/file/file/service/FileMapper.java (best guess)
+### The error may involve com.yao.file.file.service.FileMapper.isChunkUploaded-Inline
+### The error occurred while setting parameters
+### SQL: select c.chunk_index, case when f.chunk_index is null then 0 else 1 end as is_uploaded      from (                         select ? as chunk_index           union all              select ? as chunk_index           union all              select ? as chunk_index           union all              select ? as chunk_index                 ) c      left join f_file_chunk f on f.chunk_index=c.chunk_index and f.file_hash=? and f.deleted=1
+### Cause: java.sql.SQLSyntaxErrorException: Table 'file.f_file_chunk' doesn't exist
+; bad SQL grammar []
+	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:244)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:102)
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:95)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:362)
+	at jdk.proxy2/jdk.proxy2.$Proxy113.selectList(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:209)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.executeForMany(MybatisMapperMethod.java:186)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.execute(MybatisMapperMethod.java:99)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$PlainMethodInvoker.invoke(MybatisMapperProxy.java:156)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:93)
+	at jdk.proxy2/jdk.proxy2.$Proxy121.isChunkUploaded(Unknown Source)
+	at com.yao.file.file.service.FileService.getPresignedUrls(FileService.java:346)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:715)
+	at com.yao.file.file.service.FileService$$SpringCGLIB$$0.getPresignedUrls(<generated>)
+	at com.yao.file.file.control.IController.getPresignedUrls(IController.java:137)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158)
+	at org.springframework.validation.beanvalidation.MethodValidationInterceptor.invoke(MethodValidationInterceptor.java:172)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:719)
+	at com.yao.file.file.control.IController$$SpringCGLIB$$0.getPresignedUrls(<generated>)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:376)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at com.yao.file.file.config.LoginFilterConfig.doFilterInternal(LoginFilterConfig.java:54)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:347)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:411)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1308)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2202)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:947)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.sql.SQLSyntaxErrorException: Table 'file.f_file_chunk' doesn't exist
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:912)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:354)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.query(PreparedStatementHandler.java:65)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.query(RoutingStatementHandler.java:80)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:61)
+	at jdk.proxy2/jdk.proxy2.$Proxy171.query(Unknown Source)
+	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:65)
+	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:336)
+	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:158)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:110)
+	at com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor.intercept(MybatisPlusInterceptor.java:81)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:59)
+	at jdk.proxy2/jdk.proxy2.$Proxy170.query(Unknown Source)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:154)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:147)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:142)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:348)
+	... 111 more
+17:03:40.293 [http-nio-8002-exec-1] ERROR ERROR - 异常:文件已上传
+17:04:20.424 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:04:20.461 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:05:28.523 [http-nio-8002-exec-1] ERROR ERROR - 异常:文件不存在
+17:05:28.563 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:05:48.207 [http-nio-8002-exec-1] ERROR ERROR - 异常:文件不存在
+17:05:48.254 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:05:48.504 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:05:48.533 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:05:48.560 [http-nio-8002-exec-1] ERROR ERROR - 异常:文件不存在
+17:05:48.575 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:05:48.795 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:05:48.821 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:05:48.851 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:05:48.867 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:05:49.111 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:05:49.142 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:05:49.159 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:05:49.187 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:05:49.423 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:05:49.443 [http-nio-8002-exec-1] ERROR ERROR - 异常:文件不存在
+17:05:49.472 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:05:49.494 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:05:49.736 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:05:49.763 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:05:49.781 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:05:49.792 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:05:49.838 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:05:49.901 [http-nio-8002-exec-9] ERROR ERROR - 异常
+java.lang.IllegalStateException: java.lang.UnsupportedOperationException
+	at io.minio.MinioAsyncClient.throwMinioException(MinioAsyncClient.java:3787)
+	at io.minio.MinioClient.composeObject(MinioClient.java:375)
+	at com.yao.file.file.service.FileService.mergeChunk(FileService.java:431)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:715)
+	at com.yao.file.file.service.FileService$$SpringCGLIB$$0.mergeChunk(<generated>)
+	at com.yao.file.file.control.IController.mergeChunk(IController.java:151)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158)
+	at org.springframework.validation.beanvalidation.MethodValidationInterceptor.invoke(MethodValidationInterceptor.java:172)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:719)
+	at com.yao.file.file.control.IController$$SpringCGLIB$$0.mergeChunk(<generated>)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:376)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at com.yao.file.file.config.LoginFilterConfig.doFilterInternal(LoginFilterConfig.java:54)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:347)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:411)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1308)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2202)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:947)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.UnsupportedOperationException
+	at java.base/java.util.ImmutableCollections.uoe(ImmutableCollections.java:142)
+	at java.base/java.util.ImmutableCollections$AbstractImmutableList.set(ImmutableCollections.java:262)
+	at io.minio.MinioAsyncClient.lambda$calculatePartCount$1(MinioAsyncClient.java:600)
+	at java.base/java.util.concurrent.CompletableFuture.biApply(CompletableFuture.java:1311)
+	at java.base/java.util.concurrent.CompletableFuture$BiApply.tryFire(CompletableFuture.java:1280)
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510)
+	at java.base/java.util.concurrent.CompletableFuture.complete(CompletableFuture.java:2179)
+	at io.minio.BaseS3Client$1.onResponse(BaseS3Client.java:394)
+	at io.minio.BaseS3Client$1.onResponse(BaseS3Client.java:380)
+	at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:584)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	... 1 more
+17:11:42.112 [http-nio-8001-exec-2] ERROR ERROR - 异常：Required cookie 'Authorization_REFRESH_TOKEN' for method parameter type String is not present
+17:11:42.363 [http-nio-8001-exec-1] ERROR ERROR - 异常：Required cookie 'Authorization_REFRESH_TOKEN' for method parameter type String is not present
+17:12:08.130 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:12:08.155 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:12:14.883 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:12:14.914 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:12:52.714 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:12:52.748 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:12:52.794 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:12:52.823 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:12:52.851 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:12:52.882 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:12:52.914 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:12:52.948 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:12:53.150 [http-nio-8002-exec-1] ERROR ERROR - 异常:Object does not exist
+17:14:58.767 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:14:58.812 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:14:58.832 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:14:58.865 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:14:58.901 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:14:58.938 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:14:58.969 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:14:59.000 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:14:59.033 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:14:59.052 [http-nio-8002-exec-8] ERROR ERROR - 异常:Object does not exist
+17:16:03.597 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:16:03.628 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:16:26.157 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:16:26.195 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:16:28.166 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:16:28.199 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:16:29.544 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:16:29.577 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:16:31.671 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:16:31.696 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:19:45.516 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:19:45.541 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:19:45.564 [http-nio-8002-exec-1] ERROR ERROR - 异常:文件不存在
+17:19:45.587 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:19:45.617 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:19:45.644 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:19:45.678 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:19:45.712 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:19:45.740 [http-nio-8002-exec-1] ERROR ERROR - 异常:文件不存在
+17:19:45.936 [http-nio-8002-exec-7] ERROR ERROR - 异常
+S3 operation failed; ErrorResponseException{errorResponse=ErrorResponse{code='NoSuchKey', message='Object does not exist', bucketName='file', objectName='c5a46c32f723f36e3bb4d055ecb080ce/0', resource='/file/c5a46c32f723f36e3bb4d055ecb080ce/0', requestId='18ED6547E98961AD', hostId='dd9025bab4ad464b049177c95eb6ebf374d3b3fd1af9251148b658df7ac2e3e8'}, request={method=HEAD, url=http://127.0.0.1:9000/file/c5a46c32f723f36e3bb4d055ecb080ce/0, headers=X-Amz-Date: 20261202T091945Z
+User-Agent: MinIO (Windows 11; amd64) minio-java/9.0.4
+Host: 127.0.0.1:9000
+Accept-Encoding: identity
+X-Amz-Content-Sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+Content-Md5: 1B2M2Y8AsgTpgAmY7PhCfg==
+Authorization: ██
+}, response={code=404, headers=Accept-Ranges: bytes
+Content-Length: 0
+Server: MinIO
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Vary: Origin
+Vary: Accept-Encoding
+X-Amz-Id-2: dd9025bab4ad464b049177c95eb6ebf374d3b3fd1af9251148b658df7ac2e3e8
+X-Amz-Request-Id: 18ED6547E98961AD
+X-Content-Type-Options: nosniff
+X-Minio-Error-Code: NoSuchKey
+X-Minio-Error-Desc: "The specified key does not exist."
+X-Ratelimit-Limit: 1781
+X-Ratelimit-Remaining: 1778
+X-Xss-Protection: 1; mode=block
+Date: Wed, 02 Dec 2026 09:19:45 GMT
+}}
+	at io.minio.BaseS3Client$1.onResponse(BaseS3Client.java:521)
+	at io.minio.BaseS3Client$1.onResponse(BaseS3Client.java:380)
+	at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:584)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+17:22:40.876 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:22:40.907 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:23:40.957 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:23:40.989 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:23:46.944 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:24:01.006 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件已上传
+17:24:44.329 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:24:44.387 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:24:44.439 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:24:44.716 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:24:44.746 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:24:44.763 [http-nio-8002-exec-1] ERROR ERROR - 异常:文件不存在
+17:24:44.785 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:24:45.048 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:24:45.074 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:24:45.090 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:24:45.110 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:24:45.367 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:24:45.396 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:24:45.415 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:24:45.438 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:24:45.686 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:24:45.715 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:24:45.742 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:24:45.758 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:24:46.029 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:24:46.056 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:24:46.075 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:24:46.092 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:24:46.141 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:25:50.011 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:25:50.048 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:25:50.069 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:25:50.356 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:25:50.384 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:25:50.403 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:25:50.420 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:25:50.657 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:25:50.677 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:25:50.692 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:25:50.710 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:25:50.956 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:25:50.981 [http-nio-8002-exec-1] ERROR ERROR - 异常:文件不存在
+17:25:50.998 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:25:51.016 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:25:51.242 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:25:51.266 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:25:51.285 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:25:51.300 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:25:51.543 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:25:51.574 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:25:51.594 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:25:51.605 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:25:51.845 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:25:51.876 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:25:51.891 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:25:51.905 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:25:52.138 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:25:52.161 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:25:52.179 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:25:52.197 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:25:52.442 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:25:52.471 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:25:52.485 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:25:52.505 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:25:52.771 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:25:52.797 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:25:52.816 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:25:52.833 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:25:53.085 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:25:53.109 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:25:53.125 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:25:53.146 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:25:53.397 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:25:53.418 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:25:53.435 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:25:53.453 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:25:53.703 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:25:53.736 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:25:53.754 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:25:53.770 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:25:54.028 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:25:54.059 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:25:54.077 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:25:54.096 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:25:54.379 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:25:54.402 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:25:54.419 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:25:54.436 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:25:54.681 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:25:54.698 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:25:54.718 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:25:54.735 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:25:54.975 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:25:54.999 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:25:55.020 [http-nio-8002-exec-1] ERROR ERROR - 异常:文件不存在
+17:25:55.033 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:25:55.305 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:25:55.336 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:25:55.357 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:25:55.379 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:25:55.617 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:25:55.633 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:25:55.663 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:25:55.694 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:25:55.935 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:25:55.961 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:25:55.976 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:25:55.989 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:25:56.217 [http-nio-8002-exec-1] ERROR ERROR - 异常:文件不存在
+17:25:56.237 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:25:56.261 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:25:56.281 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:25:56.539 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:25:56.565 [http-nio-8002-exec-1] ERROR ERROR - 异常:文件不存在
+17:25:56.578 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:25:56.594 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:25:56.837 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:25:56.858 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:25:56.877 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:25:56.889 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:25:57.129 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:25:57.151 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:25:57.165 [http-nio-8002-exec-1] ERROR ERROR - 异常:文件不存在
+17:25:57.183 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:25:57.429 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:25:57.457 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:25:57.472 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:25:57.484 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:25:57.718 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:25:57.739 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:25:57.753 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:25:57.769 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:25:57.984 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:25:58.011 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:25:58.030 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:25:58.053 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:25:58.319 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:25:58.344 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:25:58.362 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:25:58.380 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:25:58.605 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:25:58.629 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:25:58.646 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:25:58.660 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:25:58.887 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:25:58.901 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:25:58.915 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:25:58.931 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:41:32.090 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件已上传
+17:46:38.060 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:46:38.088 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:46:38.114 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:46:38.380 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:46:38.401 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:46:38.410 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:46:38.427 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:46:38.668 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:46:38.688 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:46:38.700 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:46:38.718 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:46:38.933 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:46:38.952 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:46:38.966 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:46:38.982 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:46:39.203 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:46:39.227 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:46:39.242 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:46:39.252 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:56:24.949 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:56:24.967 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:56:24.981 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:56:30.216 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:56:30.217 [http-nio-8002-exec-1] ERROR ERROR - 异常:文件不存在
+17:56:30.220 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:56:30.220 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:56:30.220 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:56:30.252 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:56:30.252 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:56:30.254 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:56:30.258 [http-nio-8002-exec-1] ERROR ERROR - 异常:文件不存在
+17:56:30.258 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:56:30.264 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:56:30.266 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:56:30.269 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:56:30.275 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:56:30.275 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:56:30.275 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:56:30.279 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:56:30.282 [http-nio-8002-exec-1] ERROR ERROR - 异常:文件不存在
+17:56:30.288 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:56:30.301 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:56:30.301 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在
+17:56:30.301 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:56:30.301 [http-nio-8002-exec-6] ERROR ERROR - 异常:文件不存在
+17:56:30.313 [http-nio-8002-exec-5] ERROR ERROR - 异常:文件不存在
+17:56:30.315 [http-nio-8002-exec-4] ERROR ERROR - 异常:文件不存在
+17:56:30.315 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:56:30.315 [http-nio-8002-exec-3] ERROR ERROR - 异常:文件不存在
+17:56:30.315 [http-nio-8002-exec-1] ERROR ERROR - 异常:文件不存在
+17:56:30.322 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:56:30.324 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:56:38.296 [http-nio-8002-exec-2] ERROR ERROR - 异常:文件不存在
+17:56:38.299 [http-nio-8002-exec-7] ERROR ERROR - 异常:文件不存在
+17:56:38.299 [http-nio-8002-exec-9] ERROR ERROR - 异常:文件不存在
+17:56:38.300 [http-nio-8002-exec-10] ERROR ERROR - 异常:文件不存在
+17:56:38.302 [http-nio-8002-exec-8] ERROR ERROR - 异常:文件不存在

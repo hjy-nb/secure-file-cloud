@@ -1,0 +1,24 @@
+16:03:26.814 [reactor-http-nio-4] ERROR ERROR - reactor.netty.channel.AbortedException: io.netty.channel.StacklessClosedChannelException
+16:23:22.287 [http-nio-8002-exec-6] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:33:58.682 [http-nio-8002-exec-2] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:34:01.277 [http-nio-8002-exec-4] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:34:02.353 [http-nio-8002-exec-1] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:34:19.197 [http-nio-8002-exec-4] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:34:20.071 [http-nio-8002-exec-1] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:34:20.301 [http-nio-8002-exec-10] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:34:20.530 [http-nio-8002-exec-8] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:34:20.726 [http-nio-8002-exec-9] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:34:20.958 [http-nio-8002-exec-7] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:34:21.115 [http-nio-8002-exec-5] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:34:21.327 [http-nio-8002-exec-2] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:34:21.566 [http-nio-8002-exec-3] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:34:21.767 [http-nio-8002-exec-6] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:34:21.967 [http-nio-8002-exec-4] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:34:22.162 [http-nio-8002-exec-1] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:34:29.356 [http-nio-8002-exec-10] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:35:34.777 [http-nio-8002-exec-3] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:35:39.039 [http-nio-8002-exec-1] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:38:50.166 [http-nio-8002-exec-3] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:38:50.847 [http-nio-8002-exec-4] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:39:04.405 [http-nio-8002-exec-6] ERROR ERROR - 异常:操作频繁,请稍后再试
+16:41:00.299 [http-nio-8002-exec-9] ERROR ERROR - 异常:操作频繁,请稍后再试

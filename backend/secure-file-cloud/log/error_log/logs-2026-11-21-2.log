@@ -1,0 +1,4 @@
+13:12:05.226 [http-nio-8001-exec-7] ERROR ERROR - 异常：code: 400, 验证失败 request id: 01A201AB-4315-583C-AA5F-D6053AED535A
+13:22:10.360 [http-nio-8001-exec-8] ERROR ERROR - 异常：验证码发送失败
+13:22:59.254 [http-nio-8001-exec-2] ERROR ERROR - 异常：code: 400, 验证失败 request id: 01A201B5-3DC8-5071-AEA1-FD32A6CA2ADF
+13:23:25.612 [http-nio-8001-exec-3] ERROR ERROR - 异常：code: 400, 验证失败 request id: 01A201B5-A4DC-5CB7-AC7E-8211F53F54E7

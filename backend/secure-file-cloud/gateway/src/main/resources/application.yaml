@@ -1,0 +1,56 @@
+server:
+  port: 8000
+
+spring:
+  application:
+    name: gateway
+  config:
+    import: optional:file:D:\java_idea\IntelliJ IDEA 2025.3.3\saveProject\secure-file-cloud\.env[.properties]
+  cloud:
+    nacos:
+      discovery:
+        server-addr: ${NACOS_SERVER_ADDR}
+        username: ${NACOS_USER}
+        password: ${NACOS_PASSWORD}
+    gateway:
+      server:
+        webflux:
+          filter:
+            json-to-grpc:
+              enabled: false   #Nacos 客户端带进来的是 shaded 版 gRPc,但 Spring Cloud Gateway 默认使用的是 gRPc,所以这里需要禁用
+          routes:
+            - id: auth
+              uri: lb://auth
+              predicates:
+                - Path=/hjy/file/auth/**
+              filters:
+                - StripPrefix=1
+            - id: file
+              uri: lb://file
+              predicates:
+                - Path=/hjy/file/file/**
+              filters:
+                - StripPrefix=1
+            - id: push
+              uri: lb://push
+              predicates:
+                - Path=/hjy/file/push/**
+              filters:
+                - StripPrefix=1
+#          globalcors:
+#            add-to-simple-url-handler-mapping: true        #网关没匹配到的请求也进行下面cors判断
+#            cors-configurations:
+#              '[/**]':
+#                allowedOriginPatterns:
+#                  - 'http://localhost:5173'
+#                  - 'http://127.0.0.1:5173'
+#                allowedMethods:
+#                  - GET
+#                  - POST
+#                  - PUT
+#                  - DELETE
+#                  - PATCH
+#                  - OPTIONS
+#                allowedHeaders: "*"
+#                allowCredentials: true
+#                maxAge: 3600

@@ -1,0 +1,18 @@
+cluster.name: my-es
+
+node.name: node-1
+
+network.host: 0.0.0.0          # 0.0.0.0 允许容器外访问
+
+http.port: 9200
+
+transport.port: 9300
+
+discovery.type: single-node
+
+action.destructive_requires_name: true   # 删索引必须写名字，禁止 _all / 通配符
+
+xpack.security.enabled: true
+
+xpack.security.http.ssl.enabled: false
+

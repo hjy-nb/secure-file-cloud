@@ -1,0 +1,8 @@
+16:42:17.710 [http-nio-8001-exec-1] ERROR ERROR - 异常：Token无效
+16:42:47.541 [http-nio-8001-exec-5] ERROR ERROR - 异常：java.net.ConnectException: Connection refused: getsockopt
+16:43:45.514 [http-nio-8001-exec-8] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+16:44:04.360 [http-nio-8001-exec-3] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+16:44:47.270 [http-nio-8001-exec-6] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+18:38:59.443 [http-nio-8001-exec-10] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+18:40:50.576 [http-nio-8001-exec-2] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+18:45:17.165 [http-nio-8001-exec-6] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'

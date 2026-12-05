@@ -1,0 +1,46 @@
+server:
+  port: 8001
+
+spring:
+  application:
+    name: auth
+  config:
+    import: optional:file:D:\java_idea\IntelliJ IDEA 2025.3.3\saveProject\secure-file-cloud\.env[.properties]
+  cloud:
+    nacos:
+      discovery:
+        server-addr: ${NACOS_SERVER_ADDR}
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://${MYSQL_ADDR}/file
+    username: ${MYSQL_USER}
+    password: ${MYSQL_PASSWORD}
+  data:
+    redis:
+      host: ${REDIS_HOST}
+      port: ${REDIS_PORT}
+      password: ${REDIS_PASSWORD}
+      lettuce:
+        pool:
+          max-active: 16
+          max-idle: 8
+          min-idle: 4
+          max-wait: 3000ms
+
+pnvs:
+  access-key-id: ${PNVS_ACCESS_KEY_ID}
+  access-key-secret: ${PNVS_ACCESS_KEY_SECRET}
+  endpoint: ${PNVS_ENDPOINT}
+  sign-name: ${PNVS_SIGN_NAME}
+  template-code: ${PNVS_TEMPLATE_CODE}
+  code-ttl: 300
+
+minio:
+  endpoint: ${MINIO_ENDPOINT}
+  access-key: ${MINIO_ACCESS_KEY}
+  secret-key: ${MINIO_SECRET_KEY}
+  bucket-name: ${MINIO_BUCKET_NAME}
+
+avatar:
+  name: avatar.png
+  content-type: image/png

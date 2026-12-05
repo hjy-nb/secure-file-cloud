@@ -1,0 +1,6 @@
+17:13:19.749 [http-nio-8001-exec-1] ERROR ERROR - 异常：Required cookie 'Authorization_REFRESH_TOKEN' for method parameter type String is not present
+17:13:20.066 [http-nio-8001-exec-3] ERROR ERROR - 异常：Required cookie 'Authorization_REFRESH_TOKEN' for method parameter type String is not present
+17:14:08.796 [http-nio-8001-exec-5] ERROR ERROR - 异常：Required cookie 'Authorization_REFRESH_TOKEN' for method parameter type String is not present
+17:14:13.126 [http-nio-8001-exec-2] ERROR ERROR - 异常：验证码发送失败
+17:14:18.852 [http-nio-8001-exec-6] ERROR ERROR - 异常：Required cookie 'Authorization_REFRESH_TOKEN' for method parameter type String is not present
+17:14:23.059 [http-nio-8001-exec-7] ERROR ERROR - 异常：验证码发送失败

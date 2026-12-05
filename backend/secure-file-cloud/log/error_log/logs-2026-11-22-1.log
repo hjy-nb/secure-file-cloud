@@ -1,0 +1,64 @@
+15:08:55.338 [boundedElastic-11] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for auth"
+15:08:55.415 [boundedElastic-11] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for auth"
+15:08:55.436 [boundedElastic-11] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for auth"
+15:08:55.451 [boundedElastic-11] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for auth"
+15:08:55.566 [boundedElastic-11] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for auth"
+15:08:55.592 [boundedElastic-11] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for auth"
+15:08:55.618 [boundedElastic-11] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for auth"
+15:08:55.634 [boundedElastic-11] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for auth"
+15:09:04.667 [boundedElastic-11] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for auth"
+15:09:10.518 [http-nio-8001-exec-1] ERROR ERROR - 异常：用户名错误
+15:12:01.400 [reactor-http-nio-1] ERROR ERROR - java.lang.IllegalArgumentException: CharSequence cannot be null or empty.
+15:12:09.987 [reactor-http-nio-6] ERROR ERROR - java.lang.IllegalArgumentException: CharSequence cannot be null or empty.
+15:12:12.189 [reactor-http-nio-9] ERROR ERROR - java.lang.IllegalArgumentException: CharSequence cannot be null or empty.
+15:12:13.148 [reactor-http-nio-12] ERROR ERROR - java.lang.IllegalArgumentException: CharSequence cannot be null or empty.
+15:13:45.557 [reactor-http-nio-16] ERROR ERROR - java.lang.IllegalArgumentException: CharSequence cannot be null or empty.
+15:15:00.282 [reactor-http-nio-4] ERROR ERROR - java.lang.IllegalArgumentException: CharSequence cannot be null or empty.
+15:17:30.032 [reactor-http-nio-8] ERROR ERROR - java.lang.IllegalArgumentException: CharSequence cannot be null or empty.
+15:33:21.631 [reactor-http-nio-6] ERROR ERROR - java.lang.IllegalArgumentException: CharSequence cannot be null or empty.
+15:34:09.074 [http-nio-8001-exec-4] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+15:54:13.184 [http-nio-8001-exec-10] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+15:54:35.235 [http-nio-8001-exec-6] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+16:00:34.332 [http-nio-8001-exec-8] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+16:01:19.011 [http-nio-8001-exec-3] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+16:01:49.052 [http-nio-8001-exec-4] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+16:11:57.699 [http-nio-8001-exec-10] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+16:18:45.704 [http-nio-8001-exec-6] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+16:22:21.935 [http-nio-8001-exec-10] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+16:22:33.041 [http-nio-8001-exec-5] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+16:24:20.713 [http-nio-8001-exec-7] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+16:26:21.746 [http-nio-8001-exec-5] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+16:26:23.922 [http-nio-8001-exec-8] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+16:39:16.231 [http-nio-8001-exec-9] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+16:39:30.965 [http-nio-8001-exec-10] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+16:41:18.131 [http-nio-8001-exec-6] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+16:41:55.456 [http-nio-8001-exec-5] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+16:45:07.909 [http-nio-8001-exec-9] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+16:47:33.983 [http-nio-8001-exec-10] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+16:51:53.257 [http-nio-8001-exec-10] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+16:55:38.258 [http-nio-8001-exec-6] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+17:19:53.317 [http-nio-8001-exec-8] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+17:20:00.958 [http-nio-8001-exec-1] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+17:22:43.017 [http-nio-8001-exec-5] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+17:22:47.972 [http-nio-8001-exec-8] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+17:22:50.060 [http-nio-8001-exec-1] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+17:23:03.966 [http-nio-8001-exec-6] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+17:23:14.951 [http-nio-8001-exec-9] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+17:24:26.999 [http-nio-8001-exec-1] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+17:24:34.942 [http-nio-8001-exec-9] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+17:52:42.464 [http-nio-8001-exec-2] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+17:57:05.966 [http-nio-8001-exec-5] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+18:04:01.067 [http-nio-8001-exec-5] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+18:04:05.004 [http-nio-8001-exec-10] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+18:04:15.960 [http-nio-8001-exec-2] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+18:04:22.940 [http-nio-8001-exec-3] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+18:06:55.979 [http-nio-8001-exec-6] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+18:09:08.989 [http-nio-8001-exec-3] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+18:14:45.243 [http-nio-8001-exec-5] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+18:15:18.456 [http-nio-8001-exec-7] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+18:22:36.545 [http-nio-8001-exec-5] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+18:23:08.518 [http-nio-8001-exec-10] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+18:35:21.482 [http-nio-8001-exec-3] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+19:55:27.869 [http-nio-8001-exec-2] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+20:08:47.640 [http-nio-8001-exec-7] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'
+20:16:10.274 [http-nio-8001-exec-1] ERROR ERROR - 异常：No converter for [class com.yao.file.utils.Result] with preset Content-Type 'image/png'

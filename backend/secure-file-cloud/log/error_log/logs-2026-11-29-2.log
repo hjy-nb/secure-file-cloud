@@ -1,0 +1,27 @@
+15:31:01.819 [reactor-http-nio-16] ERROR ERROR - reactor.netty.channel.AbortedException: io.netty.channel.StacklessClosedChannelException
+15:31:11.807 [reactor-http-nio-10] ERROR ERROR - reactor.netty.channel.AbortedException: Connection has been closed BEFORE send operation
+16:03:10.873 [reactor-http-nio-12] ERROR ERROR - io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: /10.110.9.154:8002
+16:03:10.873 [reactor-http-nio-13] ERROR ERROR - io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: /10.110.9.154:8002
+16:03:10.877 [reactor-http-nio-1] ERROR ERROR - io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: /10.110.9.154:8002
+16:03:10.877 [reactor-http-nio-15] ERROR ERROR - io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: /10.110.9.154:8002
+16:03:10.877 [reactor-http-nio-14] ERROR ERROR - io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: /10.110.9.154:8002
+16:03:10.877 [reactor-http-nio-16] ERROR ERROR - io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: /10.110.9.154:8002
+16:03:11.809 [reactor-http-nio-8] ERROR ERROR - reactor.netty.channel.AbortedException: Connection has been closed BEFORE send operation
+16:03:14.866 [reactor-http-nio-5] ERROR ERROR - io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: /10.110.9.154:8002
+16:03:14.866 [reactor-http-nio-8] ERROR ERROR - io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: /10.110.9.154:8002
+16:03:14.866 [reactor-http-nio-7] ERROR ERROR - io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: /10.110.9.154:8002
+16:03:14.866 [reactor-http-nio-6] ERROR ERROR - io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: /10.110.9.154:8002
+16:03:14.896 [reactor-http-nio-10] ERROR ERROR - io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: /10.110.9.154:8002
+16:03:14.896 [reactor-http-nio-9] ERROR ERROR - io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: /10.110.9.154:8002
+16:03:17.834 [reactor-http-nio-15] ERROR ERROR - io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: /10.110.9.154:8002
+16:03:17.834 [reactor-http-nio-14] ERROR ERROR - io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: /10.110.9.154:8002
+16:03:17.834 [reactor-http-nio-16] ERROR ERROR - io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: /10.110.9.154:8002
+16:03:17.834 [reactor-http-nio-13] ERROR ERROR - io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: /10.110.9.154:8002
+16:03:17.834 [reactor-http-nio-1] ERROR ERROR - io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: /10.110.9.154:8002
+16:03:17.848 [reactor-http-nio-2] ERROR ERROR - io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: /10.110.9.154:8002
+16:03:19.840 [boundedElastic-24] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for file"
+16:03:19.840 [boundedElastic-23] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for file"
+16:03:19.840 [boundedElastic-22] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for file"
+16:03:19.841 [boundedElastic-22] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for file"
+16:03:19.841 [boundedElastic-23] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for file"
+16:03:19.841 [boundedElastic-24] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for file"

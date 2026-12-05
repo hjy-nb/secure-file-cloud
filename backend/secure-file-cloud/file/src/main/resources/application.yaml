@@ -1,0 +1,53 @@
+server:
+  port: 8002
+
+spring:
+  application:
+    name: file
+  config:
+    import: optional:file:D:\java_idea\IntelliJ IDEA 2025.3.3\saveProject\secure-file-cloud\.env[.properties]
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+  cloud:
+    nacos:
+      discovery:
+        server-addr: ${NACOS_SERVER_ADDR}
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://${MYSQL_ADDR}/file
+    username: ${MYSQL_USER}
+    password: ${MYSQL_PASSWORD}
+  data:
+    redis:
+      host: ${REDIS_HOST}
+      port: ${REDIS_PORT}
+      password: ${REDIS_PASSWORD}
+      lettuce:
+        pool:
+          max-active: 16
+          max-idle: 8
+          min-idle: 4
+          max-wait: 3000ms
+  elasticsearch:
+    uris: ${ELASTICSEARCH_ADDR}
+    username: ${ELASTICSEARCH_USERNAME}
+    password: ${ELASTICSEARCH_PASSWORD}
+    connection-timeout: 5s
+    socket-timeout: 30s
+    restclient:
+      ssl:
+        bundle: es
+  ssl:
+    bundle:
+      pem:
+        es:
+          truststore:
+            certificate: file:${ELASTICSEARCH_SSL_PATH}  #file表从磁盘上找(spring语法)
+
+minio:
+  endpoint: ${MINIO_ENDPOINT}
+  access-key: ${MINIO_ACCESS_KEY}
+  secret-key: ${MINIO_SECRET_KEY}
+  bucket-name: ${MINIO_BUCKET_NAME}

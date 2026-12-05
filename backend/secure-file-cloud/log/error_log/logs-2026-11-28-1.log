@@ -1,0 +1,142 @@
+17:16:34.657 [boundedElastic-26] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for file"
+17:16:34.657 [boundedElastic-28] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for file"
+17:16:34.657 [boundedElastic-27] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for file"
+17:16:34.657 [boundedElastic-29] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for file"
+17:16:34.692 [boundedElastic-26] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for file"
+17:16:34.790 [boundedElastic-26] ERROR ERROR - org.springframework.cloud.gateway.support.NotFoundException: 503 SERVICE_UNAVAILABLE "Unable to find instance for file"
+17:16:50.186 [http-nio-8002-exec-5] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+17:16:55.654 [http-nio-8002-exec-6] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+17:17:12.723 [http-nio-8002-exec-3] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+17:17:40.327 [http-nio-8002-exec-4] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+17:17:44.801 [http-nio-8002-exec-8] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+17:17:59.577 [http-nio-8002-exec-10] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+17:18:03.016 [http-nio-8002-exec-2] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+17:18:04.659 [http-nio-8002-exec-6] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+17:18:12.651 [http-nio-8002-exec-7] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+17:18:20.653 [http-nio-8002-exec-5] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+17:18:26.756 [http-nio-8002-exec-9] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+17:18:36.137 [http-nio-8002-exec-2] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+17:18:37.306 [http-nio-8002-exec-8] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+17:20:22.198 [http-nio-8002-exec-6] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+17:21:18.055 [http-nio-8002-exec-6] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+17:22:43.827 [http-nio-8002-exec-9] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+17:22:45.748 [http-nio-8002-exec-4] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+17:23:16.594 [http-nio-8002-exec-8] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+17:23:22.755 [http-nio-8002-exec-1] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+17:23:28.010 [http-nio-8002-exec-4] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+17:25:16.789 [http-nio-8002-exec-2] ERROR ERROR - 字段转换异常 ：Required request parameter 'fileIds' for method parameter type List is not present
+18:11:47.571 [http-nio-8001-exec-2] ERROR ERROR - 异常：Required cookie 'Authorization_REFRESH_TOKEN' for method parameter type String is not present
+18:11:47.875 [http-nio-8001-exec-3] ERROR ERROR - 异常：Required cookie 'Authorization_REFRESH_TOKEN' for method parameter type String is not present
+18:11:47.911 [http-nio-8001-exec-7] ERROR ERROR - 异常：Required cookie 'Authorization_REFRESH_TOKEN' for method parameter type String is not present
+18:11:48.060 [http-nio-8001-exec-4] ERROR ERROR - 异常：Required cookie 'Authorization_REFRESH_TOKEN' for method parameter type String is not present
+20:49:40.374 [http-nio-8002-exec-3] ERROR ERROR - 字段校验异常：Validation failed for argument [1] in public com.yao.file.utils.Result<java.lang.Void> com.yao.file.file.control.IController.upload(java.lang.Long,com.yao.file.file.model.dto.UploadDto) throws io.minio.errors.MinioException,java.io.IOException with 2 errors: [Field error in object 'uploadDto' on field 'categoryId': rejected value [null]; codes [NotNull.uploadDto.categoryId,NotNull.categoryId,NotNull.java.lang.Long,NotNull]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [uploadDto.categoryId,categoryId]; arguments []; default message [categoryId]]; default message [文件类型不能为空]] [Field error in object 'uploadDto' on field 'hash': rejected value [null]; codes [NotBlank.uploadDto.hash,NotBlank.hash,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [uploadDto.hash,hash]; arguments []; default message [hash]]; default message [文件hash不能为空]] 
+20:51:10.912 [http-nio-8002-exec-7] ERROR ERROR - 字段校验异常：Validation failed for argument [1] in public com.yao.file.utils.Result<java.lang.Void> com.yao.file.file.control.IController.upload(java.lang.Long,com.yao.file.file.model.dto.UploadDto) throws io.minio.errors.MinioException,java.io.IOException with 2 errors: [Field error in object 'uploadDto' on field 'categoryId': rejected value [null]; codes [NotNull.uploadDto.categoryId,NotNull.categoryId,NotNull.java.lang.Long,NotNull]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [uploadDto.categoryId,categoryId]; arguments []; default message [categoryId]]; default message [文件类型不能为空]] [Field error in object 'uploadDto' on field 'hash': rejected value [null]; codes [NotBlank.uploadDto.hash,NotBlank.hash,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [uploadDto.hash,hash]; arguments []; default message [hash]]; default message [文件hash不能为空]] 
+20:52:12.052 [http-nio-8002-exec-2] ERROR ERROR - 字段校验异常：Validation failed for argument [1] in public com.yao.file.utils.Result<java.lang.Void> com.yao.file.file.control.IController.upload(java.lang.Long,com.yao.file.file.model.dto.UploadDto) throws io.minio.errors.MinioException,java.io.IOException: [Field error in object 'uploadDto' on field 'hash': rejected value [null]; codes [NotBlank.uploadDto.hash,NotBlank.hash,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [uploadDto.hash,hash]; arguments []; default message [hash]]; default message [文件hash不能为空]] 
+20:57:29.322 [] ERROR ERROR - 更新文件状态异常，文件ID：2126661757346029569
+java.util.concurrent.CompletionException: org.springframework.data.redis.RedisSystemException: Error in execution
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315)
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1807)
+	at java.base/java.util.concurrent.ThreadPerTaskExecutor$TaskRunner.run(ThreadPerTaskExecutor.java:314)
+	at java.base/java.lang.VirtualThread.run(VirtualThread.java:329)
+Caused by: org.springframework.data.redis.RedisSystemException: Error in execution
+	at org.springframework.data.redis.connection.lettuce.LettuceExceptionConverter.convert(LettuceExceptionConverter.java:68)
+	at org.springframework.data.redis.connection.lettuce.LettuceExceptionConverter.convert(LettuceExceptionConverter.java:66)
+	at org.springframework.data.redis.connection.lettuce.LettuceExceptionConverter.convert(LettuceExceptionConverter.java:44)
+	at org.springframework.data.redis.PassThroughExceptionTranslationStrategy.translate(PassThroughExceptionTranslationStrategy.java:39)
+	at org.springframework.data.redis.FallbackExceptionTranslationStrategy.translate(FallbackExceptionTranslationStrategy.java:38)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnection.convertLettuceAccessException(LettuceConnection.java:314)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnection.await(LettuceConnection.java:1014)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnection.lambda$doInvoke$2(LettuceConnection.java:451)
+	at org.springframework.data.redis.connection.lettuce.LettuceInvoker$Synchronizer.invoke(LettuceInvoker.java:658)
+	at org.springframework.data.redis.connection.lettuce.LettuceInvoker.just(LettuceInvoker.java:106)
+	at org.springframework.data.redis.connection.lettuce.LettuceStringCommands.incrBy(LettuceStringCommands.java:192)
+	at org.springframework.data.redis.connection.DefaultedRedisConnection.incrBy(DefaultedRedisConnection.java:422)
+	at org.springframework.data.redis.core.DefaultValueOperations.lambda$increment$1(DefaultValueOperations.java:93)
+	at org.springframework.data.redis.core.RedisTemplate.execute(RedisTemplate.java:414)
+	at org.springframework.data.redis.core.RedisTemplate.execute(RedisTemplate.java:381)
+	at org.springframework.data.redis.core.AbstractOperations.execute(AbstractOperations.java:166)
+	at org.springframework.data.redis.core.DefaultValueOperations.increment(DefaultValueOperations.java:93)
+	at com.yao.file.file.service.FileService.updateFileStatus(FileService.java:348)
+	at com.yao.file.file.service.FileService.lambda$uploadFile$1(FileService.java:241)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804)
+	... 2 more
+Caused by: io.lettuce.core.RedisCommandExecutionException: ERR value is not an integer or out of range
+	at io.lettuce.core.internal.ExceptionFactory.createExecutionException(ExceptionFactory.java:151)
+	at io.lettuce.core.internal.ExceptionFactory.createExecutionException(ExceptionFactory.java:120)
+	at io.lettuce.core.protocol.AsyncCommand.completeResult(AsyncCommand.java:124)
+	at io.lettuce.core.protocol.AsyncCommand.complete(AsyncCommand.java:115)
+	at io.lettuce.core.protocol.CommandWrapper.complete(CommandWrapper.java:67)
+	at io.lettuce.core.protocol.CommandHandler.complete(CommandHandler.java:756)
+	at io.lettuce.core.protocol.CommandHandler.decode(CommandHandler.java:690)
+	at io.lettuce.core.protocol.CommandHandler.channelRead(CommandHandler.java:609)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:355)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1471)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:960)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:176)
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.handle(AbstractNioChannel.java:448)
+	at io.netty.channel.nio.NioIoHandler$DefaultNioRegistration.handle(NioIoHandler.java:388)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKey(NioIoHandler.java:596)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeysOptimized(NioIoHandler.java:571)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeys(NioIoHandler.java:512)
+	at io.netty.channel.nio.NioIoHandler.run(NioIoHandler.java:484)
+	at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:274)
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:210)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1214)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+21:04:34.596 [] ERROR ERROR - 更新文件状态异常，文件ID：2126663540252471297
+java.util.concurrent.CompletionException: org.springframework.data.redis.RedisSystemException: Error in execution
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315)
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1807)
+	at java.base/java.util.concurrent.ThreadPerTaskExecutor$TaskRunner.run(ThreadPerTaskExecutor.java:314)
+	at java.base/java.lang.VirtualThread.run(VirtualThread.java:329)
+Caused by: org.springframework.data.redis.RedisSystemException: Error in execution
+	at org.springframework.data.redis.connection.lettuce.LettuceExceptionConverter.convert(LettuceExceptionConverter.java:68)
+	at org.springframework.data.redis.connection.lettuce.LettuceExceptionConverter.convert(LettuceExceptionConverter.java:66)
+	at org.springframework.data.redis.connection.lettuce.LettuceExceptionConverter.convert(LettuceExceptionConverter.java:44)
+	at org.springframework.data.redis.PassThroughExceptionTranslationStrategy.translate(PassThroughExceptionTranslationStrategy.java:39)
+	at org.springframework.data.redis.FallbackExceptionTranslationStrategy.translate(FallbackExceptionTranslationStrategy.java:38)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnection.convertLettuceAccessException(LettuceConnection.java:314)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnection.await(LettuceConnection.java:1014)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnection.lambda$doInvoke$2(LettuceConnection.java:451)
+	at org.springframework.data.redis.connection.lettuce.LettuceInvoker$Synchronizer.invoke(LettuceInvoker.java:658)
+	at org.springframework.data.redis.connection.lettuce.LettuceInvoker.just(LettuceInvoker.java:106)
+	at org.springframework.data.redis.connection.lettuce.LettuceStringCommands.incrBy(LettuceStringCommands.java:192)
+	at org.springframework.data.redis.connection.DefaultedRedisConnection.incrBy(DefaultedRedisConnection.java:422)
+	at org.springframework.data.redis.core.DefaultValueOperations.lambda$increment$1(DefaultValueOperations.java:93)
+	at org.springframework.data.redis.core.RedisTemplate.execute(RedisTemplate.java:414)
+	at org.springframework.data.redis.core.RedisTemplate.execute(RedisTemplate.java:381)
+	at org.springframework.data.redis.core.AbstractOperations.execute(AbstractOperations.java:166)
+	at org.springframework.data.redis.core.DefaultValueOperations.increment(DefaultValueOperations.java:93)
+	at com.yao.file.file.service.FileService.updateFileStatus(FileService.java:348)
+	at com.yao.file.file.service.FileService.lambda$uploadFile$1(FileService.java:241)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804)
+	... 2 more
+Caused by: io.lettuce.core.RedisCommandExecutionException: ERR value is not an integer or out of range
+	at io.lettuce.core.internal.ExceptionFactory.createExecutionException(ExceptionFactory.java:151)
+	at io.lettuce.core.internal.ExceptionFactory.createExecutionException(ExceptionFactory.java:120)
+	at io.lettuce.core.protocol.AsyncCommand.completeResult(AsyncCommand.java:124)
+	at io.lettuce.core.protocol.AsyncCommand.complete(AsyncCommand.java:115)
+	at io.lettuce.core.protocol.CommandWrapper.complete(CommandWrapper.java:67)
+	at io.lettuce.core.protocol.CommandHandler.complete(CommandHandler.java:756)
+	at io.lettuce.core.protocol.CommandHandler.decode(CommandHandler.java:690)
+	at io.lettuce.core.protocol.CommandHandler.channelRead(CommandHandler.java:609)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:355)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1471)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:960)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:176)
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.handle(AbstractNioChannel.java:448)
+	at io.netty.channel.nio.NioIoHandler$DefaultNioRegistration.handle(NioIoHandler.java:388)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKey(NioIoHandler.java:596)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeysOptimized(NioIoHandler.java:571)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeys(NioIoHandler.java:512)
+	at io.netty.channel.nio.NioIoHandler.run(NioIoHandler.java:484)
+	at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:274)
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:210)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1214)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
